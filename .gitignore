@@ -1,6 +1,5 @@
 notes/
 .idea/
-.vscode/
 .DS_Store
 test7/
 ai_agent_test_8/
@@ -143,7 +142,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .envrc
 .venv
 env/
@@ -222,7 +220,6 @@ website/.astro/
 # Custom
 .playground/
 # Local application secrets and generated artifacts
-.env.*
 !.env.example
 !.env.*.example
 node_modules/
@@ -232,3 +229,4 @@ my_ai_app/backend/media/
 my_ai_app/backend/models_cache/
 *.dump
 *.backup
+config.bat
